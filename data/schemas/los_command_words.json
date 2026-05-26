@@ -1,0 +1,257 @@
+{
+  "_metadata": {
+    "source": "cfa-and-cipm-los-command-words.pdf",
+    "description": "Official CFAI command word taxonomy — 17 command words used in CFA and CIPM LOS items",
+    "usage": "Given a LOS, the command word determines valid cognitive operations and constrains what question types can test it",
+    "blooms_scale": "1=Remember, 2=Understand, 3=Apply, 4=Analyze, 5=Evaluate, 6=Create",
+    "extracted_date": "2026-05-19"
+  },
+  "command_words": [
+    {
+      "word": "Analyze",
+      "definition": "To examine the constituent parts of something and how the parts relate to each other and to the whole",
+      "blooms_level": 4,
+      "blooms_label": "Analyze",
+      "cognitive_demand": "high",
+      "question_implications": "Questions must require decomposition of a concept, strategy, or financial statement into parts and examination of relationships. Acceptable: multi-step reasoning, component identification, relationship mapping. Not acceptable: simple recall or single-step calculation.",
+      "subsumes": [],
+      "notes": "The phrase 'including...' in a LOS highlights mandatory points in the analysis.",
+      "examples": [
+        "analyze bottom-up active strategies, including their rationale and associated processes",
+        "analyze the effects of currency movements on portfolio risk and return"
+      ]
+    },
+    {
+      "word": "Calculate",
+      "definition": "To compute, to determine by mathematical processes",
+      "blooms_level": 3,
+      "blooms_label": "Apply",
+      "cognitive_demand": "medium",
+      "question_implications": "Questions must require finding a correct numerical value. Frequently paired with 'interpret' — if so, the question must also test verbal explanation of the numerical result. When the value is found by non-mathematical means, 'determine' may replace 'calculate'.",
+      "subsumes": [],
+      "notes": "Often used as 'calculate and interpret' — interpret addresses verbal explanation of the result.",
+      "examples": [
+        "calculate and interpret the cost of equity capital using the capital asset pricing model",
+        "calculate and interpret the leverage ratio"
+      ]
+    },
+    {
+      "word": "Compare",
+      "definition": "To state the similarities and differences between",
+      "blooms_level": 2,
+      "blooms_label": "Understand",
+      "cognitive_demand": "medium",
+      "question_implications": "Questions must require identifying both similarities AND differences between two or more items. Must go beyond describing each item individually.",
+      "subsumes": ["Describe", "Explain"],
+      "notes": "Compare subsumes the ability to describe and explain each thing individually. 'Including...' highlights expected comparison points.",
+      "examples": [
+        "compare inflation measures, including their uses and limitations",
+        "compare share repurchase methods"
+      ]
+    },
+    {
+      "word": "Contrast",
+      "definition": "To state the differences between",
+      "blooms_level": 2,
+      "blooms_label": "Understand",
+      "cognitive_demand": "medium",
+      "question_implications": "Questions must focus on differences only (not similarities). Used when the key understanding relates only to how items differ.",
+      "subsumes": [],
+      "notes": "Contrast rather than Compare is used when key understanding relates only to differences.",
+      "examples": [
+        "contrast weak-form, semi-strong-form, and strong-form market efficiency",
+        "contrast absolute and relative valuation models"
+      ]
+    },
+    {
+      "word": "Define",
+      "definition": "To state exactly the meaning of",
+      "blooms_level": 1,
+      "blooms_label": "Remember",
+      "cognitive_demand": "low",
+      "question_implications": "Questions test knowledge of exact meaning of a term. Acceptable: definitional recall, term identification. These LOS are building blocks — questions should be straightforward.",
+      "subsumes": [],
+      "notes": "Used when exact meaning of a market or technical term is important. Often a building block to more advanced knowledge.",
+      "examples": [
+        "define primary and secondary markets",
+        "define forward contracts, futures contracts, options (calls and puts), swaps, and credit derivatives"
+      ]
+    },
+    {
+      "word": "Demonstrate",
+      "definition": "To show practical mastery of",
+      "blooms_level": 3,
+      "blooms_label": "Apply",
+      "cognitive_demand": "high",
+      "question_implications": "Questions must require showing practical application of a skill or concept. 'Demonstrate how...' narrows to specific means. Where calculations are relevant and covered in text, subsumes ability to calculate.",
+      "subsumes": ["Calculate"],
+      "notes": "High location in Revised Bloom's Taxonomy. 'Demonstrate how...' is a competency-oriented construction. Can be used to ask candidates to show almost any skill in action.",
+      "examples": [
+        "demonstrate the application of the Code of Ethics and Standards of Professional Conduct to situations involving issues of professional integrity",
+        "demonstrate how interest rate swaps, forwards, and futures can be used to modify a portfolio's risk and return"
+      ]
+    },
+    {
+      "word": "Describe",
+      "definition": "To state characteristic features of something, to portray it in words",
+      "blooms_level": 2,
+      "blooms_label": "Understand",
+      "cognitive_demand": "low",
+      "question_implications": "Questions test ability to state features and characteristics. Lowest in the describe-explain-discuss sequence. 'Describe how...' means 'provide an account of the ways...'",
+      "subsumes": [],
+      "notes": "Part of the describe → explain → discuss sequence of increasing depth. Describe is the shallowest.",
+      "examples": [
+        "describe sum-of-the-parts valuation and conglomerate discounts",
+        "describe the effect on a portfolio's risk of investing in assets that are less than perfectly correlated",
+        "describe how commodity swaps are used to obtain or modify exposure to commodities"
+      ]
+    },
+    {
+      "word": "Determine",
+      "definition": "To decide on through analysis of alternatives, to find or ascertain definitely",
+      "blooms_level": 4,
+      "blooms_label": "Analyze",
+      "cognitive_demand": "high",
+      "question_implications": "Questions must require processing alternatives and choosing the best one, OR finding a definite value by non-mathematical means. 'Determine whether...' requires a yes/no conclusion.",
+      "subsumes": ["State", "Select"],
+      "notes": "Determine substitutes for 'state' and 'select' in approximately nine LOS. When value is found by non-mathematical means (e.g., graphical), determine replaces calculate.",
+      "examples": [
+        "determine an appropriate time-series model to analyze a given investment problem and justify that choice",
+        "determine breakeven and shutdown points of production",
+        "determine whether the hypothesis is rejected at a given level of significance"
+      ]
+    },
+    {
+      "word": "Discuss",
+      "definition": "To examine critically from various points of view, considering pros and cons and relevant details",
+      "blooms_level": 5,
+      "blooms_label": "Evaluate",
+      "cognitive_demand": "high",
+      "question_implications": "Questions must require nuanced, integrative knowledge — examining multiple viewpoints, weighing pros and cons. Subsumes ability to evaluate and calculate. RESERVED FOR LEVEL III.",
+      "subsumes": ["Evaluate", "Calculate"],
+      "notes": "Highest in the describe → explain → discuss sequence. Reserved for use at Level III of the CFA Program curriculum.",
+      "level_restriction": "L3_only",
+      "examples": [
+        "discuss the principles of retirement planning",
+        "discuss ethical and compliance considerations in advising private clients",
+        "discuss the relationships among human capital, financial capital, and economic net worth"
+      ]
+    },
+    {
+      "word": "Estimate",
+      "definition": "To determine an approximate value for something; to reach an informed but possibly imprecise evaluation of something",
+      "blooms_level": 4,
+      "blooms_label": "Analyze",
+      "cognitive_demand": "medium",
+      "question_implications": "Questions involve finding approximate values where exact values are unknowable. Distinct from 'calculate' which implies precision.",
+      "subsumes": [],
+      "notes": "The command word available for finding an estimate of a quantity whose exact value is unknowable.",
+      "examples": [
+        "estimate a company's intrinsic value based on discounted cash flow analysis",
+        "estimate the impact of a change in accounting principle on a company's reported financial statement",
+        "estimate and interpret VaR under the parametric, historical simulation, and Monte Carlo simulation methods"
+      ]
+    },
+    {
+      "word": "Evaluate",
+      "definition": "To reach a conclusion about something by application of knowledge and judgment",
+      "blooms_level": 5,
+      "blooms_label": "Evaluate",
+      "cognitive_demand": "high",
+      "question_implications": "Questions must require forming a conclusion by processing facts and applying judgment. Not just recall or calculation — must involve assessment.",
+      "subsumes": [],
+      "notes": "Evaluations are conclusions based on skillfully processing facts and applying judgment where needed.",
+      "examples": [
+        "evaluate the credit quality of a corporate bond issuer and a bond of that issuer",
+        "evaluate the fit of a machine learning algorithm"
+      ]
+    },
+    {
+      "word": "Explain",
+      "definition": "To make clear and intelligible, provide insight into",
+      "blooms_level": 2,
+      "blooms_label": "Understand",
+      "cognitive_demand": "medium",
+      "question_implications": "Questions must test ability to clarify meaning and relationships — deeper than describe. Where calculations are relevant and covered in text, subsumes ability to calculate. 'Explain how...' means 'provide insight into the ways...'",
+      "subsumes": ["Describe", "Calculate"],
+      "notes": "Middle of the describe → explain → discuss sequence. Explain subsumes describe. Where calculations are relevant, explain subsumes calculate.",
+      "examples": [
+        "explain professionalism in investment management",
+        "explain international parity conditions",
+        "explain how flows in the balance of payment accounts affect currency exchange rates"
+      ]
+    },
+    {
+      "word": "Formulate",
+      "definition": "To express in a precise form; to devise",
+      "blooms_level": 6,
+      "blooms_label": "Create",
+      "cognitive_demand": "high",
+      "question_implications": "Questions must require either (1) stating something precisely (e.g., a hypothesis test) or (2) devising/creating something suitable for a purpose (e.g., a strategy).",
+      "subsumes": [],
+      "notes": "Two senses: precision of expression (e.g., hypothesis test) and creative devising (e.g., strategy development).",
+      "examples": [
+        "formulate a test of the hypothesis that the population correlation coefficient equals zero",
+        "formulate a portfolio positioning strategy given forward interest rates and an interest rate view"
+      ]
+    },
+    {
+      "word": "Identify",
+      "definition": "To recognize, to correctly pick out or name",
+      "blooms_level": 1,
+      "blooms_label": "Remember",
+      "cognitive_demand": "low",
+      "question_implications": "Questions test ability to recognize or pinpoint what something is. Can be paired with further action (e.g., 'identify and calculate').",
+      "subsumes": [],
+      "notes": "Sometimes the LOS stops with identification; other times it's paired with a further task like calculate.",
+      "examples": [
+        "identify tax considerations affecting a private client's investments",
+        "identify a triangular arbitrage opportunity and calculate its profit, given the bid-offer quotations for three currencies"
+      ]
+    },
+    {
+      "word": "Interpret",
+      "definition": "To explain the meaning or implications of something, to reach a conclusion about something by application of knowledge",
+      "blooms_level": 2,
+      "blooms_label": "Understand",
+      "cognitive_demand": "medium",
+      "question_implications": "Questions must test understanding of what a result means, not just ability to produce it. In 'calculate and interpret', the interpret part tests verbal understanding of the calculation and underlying formula.",
+      "subsumes": [],
+      "notes": "Often paired with 'calculate'. Understanding extends to the result AND any underlying formula. Can also test ability to draw conclusions from given results (e.g., interpret attribution results without performing the attribution).",
+      "examples": [
+        "calculate and interpret measures of central tendency",
+        "interpret the shape of the yield curve as an economic predictor",
+        "interpret the sources of portfolio returns using a specified attribution approach"
+      ]
+    },
+    {
+      "word": "Justify",
+      "definition": "To provide good reasons for, to show to be valid or appropriate",
+      "blooms_level": 5,
+      "blooms_label": "Evaluate",
+      "cognitive_demand": "high",
+      "question_implications": "Questions must require defending a practice or decision with good reasons. In 'recommend and justify', the task is to make a recommendation AND provide reasons why it's appropriate.",
+      "subsumes": [],
+      "notes": "Often paired with 'recommend'. Tasks are (1) make a recommendation and (2) provide good reasons why.",
+      "examples": [
+        "justify the use of net asset value per share (NAVPS) in REIT valuation",
+        "recommend and justify portfolio allocations and investments for a private client",
+        "recommend and justify a plan to manage risks to an individual's retirement lifestyle goals"
+      ]
+    },
+    {
+      "word": "Recommend",
+      "definition": "To advise as suitable or fit for purpose",
+      "blooms_level": 6,
+      "blooms_label": "Create",
+      "cognitive_demand": "high",
+      "question_implications": "Questions must require advising a specific course of action. Often paired with 'justify' — if so, must also provide reasons.",
+      "subsumes": [],
+      "notes": "Often found in 'recommend and justify'.",
+      "examples": [
+        "recommend practices and procedures designed to prevent violations of the Code of Ethics and Standards of Professional Conduct",
+        "recommend and justify an asset allocation using mean-variance optimization"
+      ]
+    }
+  ]
+}

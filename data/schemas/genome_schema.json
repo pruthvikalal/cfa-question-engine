@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CFA L2 MCQ Genome Schema",
+  "description": "Unified schema for both CFA Level II question formats: standalone MCQs and vignette-based item sets. Designed for AI-powered question generation, validation, and psychometric analysis.",
+  "version": "1.0.0",
+  "created": "2026-05-19",
+
+  "definitions": {
+    "exhibit": {
+      "type": "object",
+      "description": "An exhibit (table, chart, or figure) referenced in a vignette narrative",
+      "properties": {
+        "exhibit_number": { "type": "integer", "description": "Sequential number within the vignette (1, 2, 3...)" },
+        "exhibit_label": { "type": "string", "description": "Display label e.g. 'Exhibit 1'" },
+        "type": {
+          "type": "string",
+          "enum": ["table", "chart", "figure", "text_table_in_narrative"],
+          "description": "table=data table image, chart=graphical chart, figure=diagram, text_table_in_narrative=table rendered as text in the question PDF"
+        },
+        "image_file": { "type": ["string", "null"], "description": "Relative path to extracted PNG image" },
+        "structured_data": { "type": ["string", "null"], "description": "OCR'd text representation of the exhibit content" },
+        "dimensions": { "type": ["string", "null"], "description": "Image dimensions WxH pixels" },
+        "source_page": { "type": ["integer", "null"], "description": "PDF page number (0-indexed) where exhibit appears" },
+        "description": { "type": ["string", "null"], "description": "Human-readable description of exhibit content" },
+        "note": { "type": ["string", "null"], "description": "Processing notes" }
+      },
+      "required": ["exhibit_number", "exhibit_label", "type"]
+    },
+
+    "question": {
+      "type": "object",
+      "description": "A single CFA L2 MCQ (always 3 options: A, B, C)",
+      "properties": {
+        "id": { "type": "string", "description": "Unique question ID e.g. CFAI_MOCK4_MORNING_001 or CFAI_PLAT_M3_001" },
+        "question_number_global": { "type": "integer", "description": "Question number within the exam session (1-44 for vignettes, 1-90 for platform)" },
+        "question_number_in_vignette": { "type": ["integer", "null"], "description": "Position within vignette (1-4). Null for standalone MCQs." },
+        "stem": { "type": "string", "description": "The question text (without options)" },
+        "option_A": { "type": "string" },
+        "option_B": { "type": "string" },
+        "option_C": { "type": "string" },
+        "correct_answer": { "type": "string", "enum": ["A", "B", "C"] },
+        "solution_full": { "type": "string", "description": "Complete solution text with per-option explanations" },
+        "topic_reference": { "type": ["string", "null"], "description": "CFA curriculum topic/reading name" },
+        "los_reference": { "type": ["string", "array", "null"], "description": "Learning Outcome Statement reference(s)" },
+        "level": { "type": "string", "const": "L2" },
+        "question_format": {
+          "type": "string",
+          "enum": ["standalone_mcq", "vignette_item_set"],
+          "description": "standalone_mcq = independent question (no shared scenario), vignette_item_set = part of a case scenario with 4 linked questions"
+        },
+        "blooms_level": { "type": ["integer", "null"], "description": "Bloom's taxonomy level 1-6, derived from LOS command word" },
+        "cognitive_demand": { "type": ["string", "null"], "enum": ["low", "medium", "high", null] },
+        "command_word": { "type": ["string", "null"], "description": "LOS command word (Calculate, Explain, Compare, etc.)" },
+        "topic_area": { "type": ["string", "null"], "description": "Top-level CFA curriculum topic area (e.g., 'Equity Valuation', 'Fixed Income'). One of the 10 standard CFA L2 topic areas." },
+        "exhibits_referenced": {
+          "type": "array",
+          "items": { "type": "integer" },
+          "description": "Exhibit numbers referenced by this specific question (within its vignette)"
+        }
+      },
+      "required": ["id", "stem", "option_A", "option_B", "option_C", "correct_answer", "question_format", "level"]
+    },
+
+    "vignette": {
+      "type": "object",
+      "description": "A case scenario with 4 linked MCQs (CFA L2 item set format)",
+      "properties": {
+        "vignette_id": { "type": "string", "description": "Unique vignette ID e.g. MOCK4_MORNING_VIG_01" },
+        "vignette_name": { "type": "string", "description": "Name of the case scenario e.g. 'Andre Bento Case Scenario'" },
+        "session": { "type": "string", "enum": ["morning", "afternoon"], "description": "Exam session" },
+        "vignette_order": { "type": "integer", "description": "Order within session (1-11)" },
+        "narrative": { "type": "string", "description": "Full case scenario text (without questions)" },
+        "exhibits": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/exhibit" },
+          "description": "Exhibits referenced in this vignette (0-3 typically)"
+        },
+        "questions": {
+          "type": "array",
+          "items": { "$ref": "#/definitions/question" },
+          "minItems": 2,
+          "maxItems": 8,
+          "description": "MCQs per vignette: CFAI mocks use exactly 4; UWorld uses 4-8"
+        },
+        "question_count": { "type": "integer", "minimum": 2, "maximum": 8, "description": "Must match length of questions array" },
+        "topics_covered": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Unique CFA curriculum topics tested in this vignette"
+        }
+      },
+      "required": ["vignette_id", "vignette_name", "narrative", "questions"]
+    }
+  },
+
+  "type": "object",
+  "properties": {
+    "metadata": {
+      "type": "object",
+      "description": "Dataset-level metadata",
+      "properties": {
+        "description": { "type": "string" },
+        "source": { "type": "string" },
+        "source_files": { "type": "object" },
+        "extraction_method": { "type": "string" },
+        "extraction_date": { "type": "string", "format": "date" },
+        "level": { "type": "string", "const": "CFA_L2" },
+        "question_format": { "type": "string" },
+        "total_vignettes": { "type": "integer" },
+        "total_questions": { "type": "integer" },
+        "exhibit_handling": { "type": "object" }
+      }
+    },
+    "vignettes": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/vignette" },
+      "description": "For vignette-based datasets"
+    },
+    "questions": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/question" },
+      "description": "For standalone MCQ datasets"
+    }
+  }
+}

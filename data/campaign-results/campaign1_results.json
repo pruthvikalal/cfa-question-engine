@@ -1,0 +1,602 @@
+{
+  "V1_baseline": {
+    "mean": 4.12,
+    "std": 0.48,
+    "scores": [
+      4.5,
+      4.5,
+      3.5,
+      4.5,
+      4.5,
+      3.5,
+      4.5,
+      3.5
+    ],
+    "details": [
+      {
+        "question": "TEST_FI_01",
+        "distractor": 1,
+        "value": "$100.00",
+        "score": 4.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: vague reasoning",
+          "plausibility: has reasoning but no derivation",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_FI_01",
+        "distractor": 2,
+        "value": "$105.00",
+        "score": 4.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: vague reasoning",
+          "plausibility: has reasoning but no derivation",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 1,
+        "value": "I(B) Independence and Objectivity",
+        "score": 3.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: vague reasoning",
+          "plausibility: topically related",
+          "adversarial: not tested",
+          "consistency: minimal reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 2,
+        "value": "V(A) Diligence and Reasonable Basis",
+        "score": 4.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: vague reasoning",
+          "plausibility: conceptually adjacent",
+          "adversarial: not tested",
+          "consistency: minimal reasoning"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 1,
+        "value": "10.0",
+        "score": 4.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: vague reasoning",
+          "plausibility: has reasoning but no derivation",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 2,
+        "value": "15.0",
+        "score": 3.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: vague reasoning",
+          "plausibility: has reasoning but no derivation",
+          "adversarial: not tested",
+          "consistency: minimal reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 1,
+        "value": "$5.00",
+        "score": 4.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: vague reasoning",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: minimal reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 2,
+        "value": "$12.00",
+        "score": 3.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: vague reasoning",
+          "plausibility: has reasoning but no derivation",
+          "adversarial: not tested",
+          "consistency: minimal reasoning"
+        ]
+      }
+    ]
+  },
+  "V2_archetype_first": {
+    "mean": 7.88,
+    "std": 0.33,
+    "scores": [
+      8,
+      8,
+      8,
+      7,
+      8,
+      8,
+      8,
+      8
+    ],
+    "details": [
+      {
+        "question": "TEST_FI_01",
+        "distractor": 1,
+        "value": "$104.85",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_FI_01",
+        "distractor": 2,
+        "value": "$101.36",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 1,
+        "value": "II(A) Material Nonpublic Information",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: conceptually adjacent",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 2,
+        "value": "V(B) Communication with Clients",
+        "score": 7,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: topically related",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 1,
+        "value": "11.6",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 2,
+        "value": "13.5",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 1,
+        "value": "$9.22",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 2,
+        "value": "$7.14",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      }
+    ]
+  },
+  "V3_error_derivation": {
+    "mean": 5.94,
+    "std": 0.73,
+    "scores": [
+      5.0,
+      6.5,
+      6.5,
+      6.5,
+      5.0,
+      6.5,
+      5.0,
+      6.5
+    ],
+    "details": [
+      {
+        "question": "TEST_FI_01",
+        "distractor": 1,
+        "value": "$104.58",
+        "score": 5.0,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: reasoning contains uncertainty/rework"
+        ]
+      },
+      {
+        "question": "TEST_FI_01",
+        "distractor": 2,
+        "value": "$100.47",
+        "score": 6.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 1,
+        "value": "III(A) Loyalty, Prudence, and Care",
+        "score": 6.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: specific error identified",
+          "plausibility: conceptually adjacent",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 2,
+        "value": "VI(B) Priority of Transactions",
+        "score": 6.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: specific error identified",
+          "plausibility: conceptually adjacent",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 1,
+        "value": "9.3",
+        "score": 5.0,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: reasoning contains uncertainty/rework"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 2,
+        "value": "13.5",
+        "score": 6.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 1,
+        "value": "$9.53",
+        "score": 5.0,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: reasoning contains uncertainty/rework"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 2,
+        "value": "$5.27",
+        "score": 6.5,
+        "notes": [
+          "archetype: missing but has reasoning",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: not tested",
+          "consistency: clean reasoning"
+        ]
+      }
+    ]
+  },
+  "V4_genome_seeded": {
+    "mean": 8.62,
+    "std": 0.74,
+    "scores": [
+      9.5,
+      9.5,
+      7.5,
+      8.5,
+      8.0,
+      8.5,
+      9.5,
+      8.0
+    ],
+    "details": [
+      {
+        "question": "TEST_FI_01",
+        "distractor": 1,
+        "value": "$104.85",
+        "score": 9.5,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: genome-backed",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_FI_01",
+        "distractor": 2,
+        "value": "$99.58",
+        "score": 9.5,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: genome-backed",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 1,
+        "value": "II(A) Material Nonpublic Information",
+        "score": 7.5,
+        "notes": [
+          "archetype: named",
+          "derivation: vague reasoning",
+          "plausibility: topically related",
+          "adversarial: genome-backed",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 2,
+        "value": "III(A) Loyalty, Prudence, and Care",
+        "score": 8.5,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: topically related",
+          "adversarial: genome-backed",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 1,
+        "value": "11.6",
+        "score": 8.0,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: genome-backed",
+          "consistency: reasoning contains uncertainty/rework"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 2,
+        "value": "13.5",
+        "score": 8.5,
+        "notes": [
+          "archetype: named",
+          "derivation: vague reasoning",
+          "plausibility: numerically derived",
+          "adversarial: genome-backed",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 1,
+        "value": "$9.22",
+        "score": 9.5,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: genome-backed",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 2,
+        "value": "$7.14",
+        "score": 8.0,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: genome-backed",
+          "consistency: reasoning contains uncertainty/rework"
+        ]
+      }
+    ]
+  },
+  "V5_adversarial": {
+    "mean": 8.94,
+    "std": 0.77,
+    "scores": [
+      10,
+      9.5,
+      8,
+      8,
+      9,
+      8.5,
+      10,
+      8.5
+    ],
+    "details": [
+      {
+        "question": "TEST_FI_01",
+        "distractor": 1,
+        "value": "$103.24",
+        "score": 10,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: tested and strong",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_FI_01",
+        "distractor": 2,
+        "value": "$101.36",
+        "score": 9.5,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: tested, moderate",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 1,
+        "value": "II(A) Material Nonpublic Information",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: vague reasoning",
+          "plausibility: topically related",
+          "adversarial: tested and strong",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_ETH_01",
+        "distractor": 2,
+        "value": "III(A) Loyalty, Prudence, and Care",
+        "score": 8,
+        "notes": [
+          "archetype: named",
+          "derivation: vague reasoning",
+          "plausibility: topically related",
+          "adversarial: tested and strong",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 1,
+        "value": "13.5",
+        "score": 9,
+        "notes": [
+          "archetype: named",
+          "derivation: vague reasoning",
+          "plausibility: numerically derived",
+          "adversarial: tested and strong",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_EQ_01",
+        "distractor": 2,
+        "value": "7.5",
+        "score": 8.5,
+        "notes": [
+          "archetype: named",
+          "derivation: vague reasoning",
+          "plausibility: numerically derived",
+          "adversarial: tested, moderate",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 1,
+        "value": "$9.22",
+        "score": 10,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: numerically derived",
+          "adversarial: tested and strong",
+          "consistency: clean reasoning"
+        ]
+      },
+      {
+        "question": "TEST_DER_01",
+        "distractor": 2,
+        "value": "$6.87",
+        "score": 8.5,
+        "notes": [
+          "archetype: named",
+          "derivation: specific error identified",
+          "plausibility: has reasoning but no derivation",
+          "adversarial: tested, moderate",
+          "consistency: clean reasoning"
+        ]
+      }
+    ]
+  }
+}

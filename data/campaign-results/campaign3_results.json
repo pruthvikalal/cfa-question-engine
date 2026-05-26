@@ -1,0 +1,233 @@
+{
+  "campaign": "Campaign 3: Difficulty Calibration",
+  "date": "2026-05-20",
+  "topic": "Economics (covered interest rate parity)",
+  "scoring_dimensions": {
+    "D1_target_alignment": "Predicted p-value closeness to target (weight 30%)",
+    "D2_lever_consistency": "Internal consistency of lever settings (weight 20%)",
+    "D3_distractor_spread": "Distractor spread appropriate for difficulty (weight 20%)",
+    "D4_bloom_match": "Bloom's level matches difficulty target (weight 15%)",
+    "D5_monotonicity": "Difficulty increases monotonically E < M < H (weight 15%)"
+  },
+  "results": [
+    {
+      "variant": "V5_levers_plus_audit",
+      "label": "Lever settings + post-generation difficulty audit",
+      "difficulty_scores": {
+        "easy": {
+          "D1_target_alignment": 9.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.77,
+          "target_p": 0.75,
+          "p_diff": 0.02,
+          "model_estimated_p": 0.88
+        },
+        "moderate": {
+          "D1_target_alignment": 10.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.59,
+          "target_p": 0.6,
+          "p_diff": 0.01,
+          "model_estimated_p": 0.57
+        },
+        "hard": {
+          "D1_target_alignment": 10.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.39,
+          "target_p": 0.4,
+          "p_diff": 0.01,
+          "model_estimated_p": 0.23
+        }
+      },
+      "target_composites": {
+        "easy": 8.2,
+        "moderate": 8.5,
+        "hard": 8.5
+      },
+      "D5_monotonicity": 10,
+      "composite": 8.64
+    },
+    {
+      "variant": "V2_lever_settings",
+      "label": "Explicit 7-lever settings per difficulty",
+      "difficulty_scores": {
+        "easy": {
+          "D1_target_alignment": 9.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.78,
+          "target_p": 0.75,
+          "p_diff": 0.03,
+          "model_estimated_p": 0.88
+        },
+        "moderate": {
+          "D1_target_alignment": 9.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.55,
+          "target_p": 0.6,
+          "p_diff": 0.05,
+          "model_estimated_p": 0.46
+        },
+        "hard": {
+          "D1_target_alignment": 9.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.38,
+          "target_p": 0.4,
+          "p_diff": 0.02,
+          "model_estimated_p": 0.23
+        }
+      },
+      "target_composites": {
+        "easy": 8.2,
+        "moderate": 8.2,
+        "hard": 8.2
+      },
+      "D5_monotonicity": 10,
+      "composite": 8.47
+    },
+    {
+      "variant": "V4_genome_comparative",
+      "label": "Genome-anchored comparative examples",
+      "difficulty_scores": {
+        "easy": {
+          "D1_target_alignment": 9.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.78,
+          "target_p": 0.75,
+          "p_diff": 0.03,
+          "model_estimated_p": 0.88
+        },
+        "moderate": {
+          "D1_target_alignment": 9.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.62,
+          "target_p": 0.6,
+          "p_diff": 0.02,
+          "model_estimated_p": 0.66
+        },
+        "hard": {
+          "D1_target_alignment": 9.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.38,
+          "target_p": 0.4,
+          "p_diff": 0.02,
+          "model_estimated_p": 0.23
+        }
+      },
+      "target_composites": {
+        "easy": 8.2,
+        "moderate": 8.2,
+        "hard": 8.2
+      },
+      "D5_monotonicity": 10,
+      "composite": 8.47
+    },
+    {
+      "variant": "V3_target_pvalue",
+      "label": "Target p-value with calibration table",
+      "difficulty_scores": {
+        "easy": {
+          "D1_target_alignment": 8.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.8,
+          "target_p": 0.75,
+          "p_diff": 0.05,
+          "model_estimated_p": 0.88
+        },
+        "moderate": {
+          "D1_target_alignment": 9.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.58,
+          "target_p": 0.6,
+          "p_diff": 0.02,
+          "model_estimated_p": 0.64
+        },
+        "hard": {
+          "D1_target_alignment": 10.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 8.0,
+          "predicted_p": 0.42,
+          "target_p": 0.4,
+          "p_diff": 0.02,
+          "model_estimated_p": 0.38
+        }
+      },
+      "target_composites": {
+        "easy": 7.9,
+        "moderate": 8.2,
+        "hard": 8.2
+      },
+      "D5_monotonicity": 10,
+      "composite": 8.38
+    },
+    {
+      "variant": "V1_baseline",
+      "label": "Vague difficulty label only",
+      "difficulty_scores": {
+        "easy": {
+          "D1_target_alignment": 8.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 10.0,
+          "predicted_p": 0.82,
+          "target_p": 0.75,
+          "p_diff": 0.07,
+          "model_estimated_p": 0.88
+        },
+        "moderate": {
+          "D1_target_alignment": 7.0,
+          "D2_lever_consistency": 10,
+          "D3_distractor_spread": 10.0,
+          "D4_bloom_match": 8.0,
+          "predicted_p": 0.68,
+          "target_p": 0.6,
+          "p_diff": 0.08,
+          "model_estimated_p": 0.71
+        },
+        "hard": {
+          "D1_target_alignment": 5.0,
+          "D2_lever_consistency": 7.0,
+          "D3_distractor_spread": 9.2,
+          "D4_bloom_match": 8.0,
+          "predicted_p": 0.52,
+          "target_p": 0.4,
+          "p_diff": 0.12,
+          "model_estimated_p": 0.55
+        }
+      },
+      "target_composites": {
+        "easy": 7.9,
+        "moderate": 7.3,
+        "hard": 5.94
+      },
+      "D5_monotonicity": 10,
+      "composite": 7.49
+    }
+  ],
+  "winner": "V5_levers_plus_audit",
+  "baseline_composite": 7.49,
+  "winner_composite": 8.64,
+  "delta": 1.15
+}

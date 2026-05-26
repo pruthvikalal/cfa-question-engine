@@ -1,0 +1,8 @@
+-   describe the types of investment problems addressed by multiple
+    linear regression and the regression process
+-   formulate a multiple linear regression model, describe the relation
+    between the dependent variable and several independent variables,
+    and interpret estimated regression coefficients
+-   explain the assumptions underlying a multiple linear regression
+    model and interpret residual plots indicating potential violations
+    of these assumptions

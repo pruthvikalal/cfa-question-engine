@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Curriculum PDFs (copyrighted — do not commit)
+curriculum/**/*.pdf
+
+# Base64 encoded files
+*.b64
+b64_*/
+b64/
+
+# Temp files
+*.tmp

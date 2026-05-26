@@ -1,0 +1,99 @@
+{
+  "campaign": "Campaign 2: CFAI Style Matching",
+  "date": "2026-05-20",
+  "topic": "Fixed Income (corporate bond credit analysis)",
+  "scoring_dimensions": {
+    "D1_register": "Formal-professional register (no contractions, colloquialisms, etc.)",
+    "D2_person_tense": "Third-person present-tense consistency",
+    "D3_sentence_metrics": "Sentence length avg 15-20, max \u226435, no nested subordination",
+    "D4_word_choice": "CFAI-preferred vocabulary",
+    "D5_stem_leadins": "Canonical stem lead-in phrases",
+    "D6_number_format": "Currency/percentage/bps formatting",
+    "D7_exhibit_format": "Exhibit title, table, units, references"
+  },
+  "weights": {
+    "D1": 0.2,
+    "D2": 0.15,
+    "D3": 0.15,
+    "D4": 0.15,
+    "D5": 0.15,
+    "D6": 0.1,
+    "D7": 0.1
+  },
+  "results": [
+    {
+      "variant": "V3_explicit_rules",
+      "label": "Explicit style rules (full voice guide)",
+      "dimensions": {
+        "D1_register": 10,
+        "D2_person_tense": 10,
+        "D3_sentence_metrics": 9.5,
+        "D4_word_choice": 8.6,
+        "D5_stem_leadins": 10,
+        "D6_number_format": 10,
+        "D7_exhibit_format": 9.5
+      },
+      "composite": 9.66
+    },
+    {
+      "variant": "V4_genome_anchored",
+      "label": "Real CFAI excerpt as style anchor",
+      "dimensions": {
+        "D1_register": 10,
+        "D2_person_tense": 10,
+        "D3_sentence_metrics": 9.5,
+        "D4_word_choice": 8.6,
+        "D5_stem_leadins": 10,
+        "D6_number_format": 9.7,
+        "D7_exhibit_format": 9.5
+      },
+      "composite": 9.63
+    },
+    {
+      "variant": "V5_rules_plus_revision",
+      "label": "Explicit rules + self-revision pass",
+      "dimensions": {
+        "D1_register": 10,
+        "D2_person_tense": 10,
+        "D3_sentence_metrics": 9.5,
+        "D4_word_choice": 8.6,
+        "D5_stem_leadins": 10,
+        "D6_number_format": 9.7,
+        "D7_exhibit_format": 9.5
+      },
+      "composite": 9.63
+    },
+    {
+      "variant": "V2_vague",
+      "label": "Vague 'CFAI style' instruction",
+      "dimensions": {
+        "D1_register": 10,
+        "D2_person_tense": 10,
+        "D3_sentence_metrics": 9.5,
+        "D4_word_choice": 8.5,
+        "D5_stem_leadins": 6.0,
+        "D6_number_format": 10,
+        "D7_exhibit_format": 9.5
+      },
+      "composite": 9.05
+    },
+    {
+      "variant": "V1_baseline",
+      "label": "No style guidance",
+      "dimensions": {
+        "D1_register": 4.0,
+        "D2_person_tense": 10,
+        "D3_sentence_metrics": 9.5,
+        "D4_word_choice": 7.1,
+        "D5_stem_leadins": 2.0,
+        "D6_number_format": 10,
+        "D7_exhibit_format": 8.0
+      },
+      "composite": 6.89
+    }
+  ],
+  "winner": "V3_explicit_rules",
+  "baseline_composite": 6.89,
+  "winner_composite": 9.66,
+  "delta": 2.77
+}

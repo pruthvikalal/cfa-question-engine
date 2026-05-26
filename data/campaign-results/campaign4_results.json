@@ -1,0 +1,89 @@
+{
+  "campaign": "Campaign 4: Plan Quality",
+  "date": "2026-05-20",
+  "topic": "Financial Reporting & Analysis (pension accounting under IFRS)",
+  "scoring_dimensions": {
+    "D1_plan_completeness": "All plan fields present (10%)",
+    "D2_solution_first": "Solution derived before vignette construction (15%)",
+    "D3_distractor_planning": "Archetypes, error IDs, adversarial checks planned (20%)",
+    "D4_data_mapping": "Required/Trap/Noise data mapped, zero orphans (15%)",
+    "D5_cross_question_coherence": "Concept, Bloom's, difficulty, stem diversity (15%)",
+    "D6_downstream_quality": "Reviewer composite of resulting vignette (25%)"
+  },
+  "results": [
+    {
+      "variant": "V5_plan_datamap_coherence",
+      "label": "Full plan + data map + cross-question coherence audit",
+      "dimensions": {
+        "D1_plan_completeness": 10.0,
+        "D2_solution_first": 10.0,
+        "D3_distractor_planning": 10.0,
+        "D4_data_mapping": 10.0,
+        "D5_cross_question_coherence": 9.5,
+        "D6_downstream_quality": 9.3
+      },
+      "composite": 9.75,
+      "reviewer_composite": 9.3
+    },
+    {
+      "variant": "V4_plan_plus_datamap",
+      "label": "Full plan + explicit vignette data map",
+      "dimensions": {
+        "D1_plan_completeness": 10.0,
+        "D2_solution_first": 10.0,
+        "D3_distractor_planning": 10.0,
+        "D4_data_mapping": 10.0,
+        "D5_cross_question_coherence": 9.7,
+        "D6_downstream_quality": 9.0
+      },
+      "composite": 9.71,
+      "reviewer_composite": 9.0
+    },
+    {
+      "variant": "V3_current_template",
+      "label": "Current full plan template",
+      "dimensions": {
+        "D1_plan_completeness": 10.0,
+        "D2_solution_first": 10.0,
+        "D3_distractor_planning": 9.5,
+        "D4_data_mapping": 9.0,
+        "D5_cross_question_coherence": 9.7,
+        "D6_downstream_quality": 8.65
+      },
+      "composite": 9.37,
+      "reviewer_composite": 8.65
+    },
+    {
+      "variant": "V2_minimal_plan",
+      "label": "Minimal plan \u2014 LOS + answer only",
+      "dimensions": {
+        "D1_plan_completeness": 3.0,
+        "D2_solution_first": 9.25,
+        "D3_distractor_planning": 3.0,
+        "D4_data_mapping": 1.25,
+        "D5_cross_question_coherence": 8.3,
+        "D6_downstream_quality": 7.85
+      },
+      "composite": 5.68,
+      "reviewer_composite": 7.85
+    },
+    {
+      "variant": "V1_no_plan",
+      "label": "No plan \u2014 direct generation",
+      "dimensions": {
+        "D1_plan_completeness": 0.0,
+        "D2_solution_first": 3.88,
+        "D3_distractor_planning": 1.25,
+        "D4_data_mapping": 0.0,
+        "D5_cross_question_coherence": 3.5,
+        "D6_downstream_quality": 7.2
+      },
+      "composite": 3.16,
+      "reviewer_composite": 7.2
+    }
+  ],
+  "winner": "V5_plan_datamap_coherence",
+  "baseline_composite": 3.16,
+  "winner_composite": 9.75,
+  "delta": 6.59
+}
